@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img">
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Does a second task in the same call hurt sentiment?</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<text x="40" y="78" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Agreement with the gold labels. Open circle: sentiment only. Full circle: concepts and sentiment in one call.</text>
+<line x1="330.0" y1="120" x2="330.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="330.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">70%</text>
+<line x1="484.0" y1="120" x2="484.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="484.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">75%</text>
+<line x1="638.0" y1="120" x2="638.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="638.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">80%</text>
+<line x1="792.0" y1="120" x2="792.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="792.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">85%</text>
+<line x1="946.0" y1="120" x2="946.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="946.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">90%</text>
+<line x1="1100.0" y1="120" x2="1100.0" y2="400" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1100.0" y="424" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">95%</text>
+<text x="40" y="170" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">Large fast model</text>
+<text x="40" y="190" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">full sample</text>
+<line x1="631.8399999999999" y1="166" x2="681.1200000000001" y2="166" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="631.8399999999999" cy="166" r="9" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="681.1200000000001" cy="166" r="9" fill="#0ea5e9" stroke="none" stroke-width="1.5"/>
+<text x="631.8399999999999" y="148" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">79.8</text>
+<text x="681.1200000000001" y="196" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="700" text-anchor="middle">81.4</text>
+<text x="705.1200000000001" y="171" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">+1.6 points</text>
+<text x="40" y="260" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">Small fast model</text>
+<text x="40" y="280" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">full sample</text>
+<line x1="588.7200000000003" y1="256" x2="721.1600000000001" y2="256" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="721.1600000000001" cy="256" r="9" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="588.7200000000003" cy="256" r="9" fill="#0ea5e9" stroke="none" stroke-width="1.5"/>
+<text x="721.1600000000001" y="238" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">82.7</text>
+<text x="588.7200000000003" y="286" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="700" text-anchor="middle">78.4</text>
+<text x="745.1600000000001" y="261" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="start">-4.3 points</text>
+<text x="40" y="350" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">Small classifier</text>
+<text x="40" y="370" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">half of the sample</text>
+<line x1="825.8799999999999" y1="346" x2="835.1200000000001" y2="346" stroke="#cbd5e1" stroke-width="3"/>
+<circle cx="835.1200000000001" cy="346" r="9" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="825.8799999999999" cy="346" r="9" fill="#0ea5e9" stroke="none" stroke-width="1.5"/>
+<text x="835.1200000000001" y="328" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">86.4</text>
+<text x="825.8799999999999" y="376" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="700" text-anchor="middle">86.1</text>
+<text x="859.1200000000001" y="351" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">-0.3 points</text>
+<line x1="1001.4399999999999" y1="110" x2="1001.4399999999999" y2="400" stroke="#020617" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1009.4399999999999" y="124" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="700" text-anchor="start">ceiling 91.8</text>
+<text x="40" y="506" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">The ceiling is the agreement of the best model with itself on a second pass. No candidate can be read against 100.</text>
+</svg>

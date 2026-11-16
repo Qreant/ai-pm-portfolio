@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img">
+<rect x="0" y="0" width="1200" height="520" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Method: one sample, one gold standard, one ceiling</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="40" y="110" width="240" height="96" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="160.0" y="155.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">735 mentions</text>
+<text x="160.0" y="174.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">6 languages x 8 sources</text>
+<text x="160" y="232" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">balanced: same target per cell</text>
+<line x1="280" y1="158" x2="340" y2="158" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="340,158 330.2,151 330.2,165" fill="#cbd5e1"/>
+<rect x="340" y="110" width="260" height="96" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="470.0" y="155.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Gold labels</text>
+<text x="470.0" y="174.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e0f2fe" font-weight="400" text-anchor="middle">best model, 8 parallel agents</text>
+<line x1="470" y1="206" x2="470" y2="262" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="470,262 463,252.2 477,252.2" fill="#cbd5e1"/>
+<rect x="340" y="262" width="260" height="96" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="470.0" y="307.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Ceiling</text>
+<text x="470.0" y="326.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">a second pass on 49 mentions</text>
+<text x="470" y="384" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">sentiment 91.8%, concepts F1 about 73</text>
+<line x1="600" y1="158" x2="660" y2="158" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="660,158 650.2,151 650.2,165" fill="#cbd5e1"/>
+<rect x="660" y="110" width="260" height="248" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="790" y="138" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Candidates</text>
+<rect x="676" y="154" width="228" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="790.0" y="178.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Large fast model</text>
+<text x="790.0" y="197.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">one call: concepts + sentiment</text>
+<rect x="676" y="220" width="228" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="790.0" y="244.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Small fast model</text>
+<text x="790.0" y="263.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">one call, two field orders</text>
+<rect x="676" y="286" width="228" height="54" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="790.0" y="310.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Small classifier</text>
+<text x="790.0" y="329.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">30 yes or no tags + sentiment</text>
+<line x1="920" y1="234" x2="980" y2="234" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="980,234 970.2,227 970.2,241" fill="#cbd5e1"/>
+<rect x="980" y="110" width="180" height="248" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070" y="138" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Score</text>
+<rect x="992" y="154" width="156" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070" y="178" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">Sentiment vs gold</text>
+<rect x="992" y="202" width="156" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070" y="226" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">Concept F1</text>
+<rect x="992" y="250" width="156" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070" y="274" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">Cost per mention</text>
+<rect x="992" y="298" width="156" height="38" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070" y="322" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">Latency</text>
+<text x="40" y="506" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">The two generative models get the same schema: 0 to 5 concepts, each with its own sentiment, then the overall sentiment.</text>
+</svg>

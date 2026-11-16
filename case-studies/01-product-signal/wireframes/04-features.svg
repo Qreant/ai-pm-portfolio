@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img">
+<rect x="0" y="0" width="1200" height="640" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Features: what customers say against what they do</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="20" y="70" width="1160" height="530" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="70" width="160" height="530" rx="12" fill="#2d556e" stroke="#2d556e" stroke-width="1.5"/>
+<rect x="168" y="70" width="12" height="530" rx="0" fill="#2d556e" stroke="none" stroke-width="1.5"/>
+<line x1="180" y1="118" x2="1180" y2="118" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="52" cy="96" r="12" fill="#00ef61" stroke="none" stroke-width="1.5"/>
+<rect x="204" y="82" width="86.8" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="247.4" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Product A</text>
+<rect x="300.8" y="82" width="86.8" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="344.2" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Product B</text>
+<rect x="397.6" y="82" width="86.8" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="441.0" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Product C</text>
+<rect x="494.40000000000003" y="82" width="86.8" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="537.8000000000001" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Product D</text>
+<rect x="591.2" y="82" width="36.4" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="609.4000000000001" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">+7</text>
+<text x="46" y="156" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Pulse</text>
+<text x="46" y="196" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Themes</text>
+<text x="46" y="236" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Signals</text>
+<rect x="20" y="256" width="4" height="32" rx="0" fill="#00ef61" stroke="none" stroke-width="1.5"/>
+<text x="46" y="276" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="start">Features</text>
+<text x="46" y="316" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Support</text>
+<text x="46" y="356" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Ask</text>
+<text x="46" y="396" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Logs</text>
+<text x="204" y="158" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Feature</text>
+<text x="504" y="158" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Launch</text>
+<text x="634" y="158" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Signals (say)</text>
+<text x="804" y="158" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Adoption (do)</text>
+<text x="960" y="158" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Verdict</text>
+<line x1="204" y1="170" x2="1160" y2="170" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="204" y="208" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 1</text>
+<rect x="284" y="199" width="170" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="199" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="198" width="110" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="198" width="120" height="12" rx="6.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="960" y="191" width="151.6" height="24" rx="12.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1035.8" y="207.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">Asked for and used</text>
+<line x1="204" y1="232" x2="1160" y2="232" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="204" y="268" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 2</text>
+<rect x="284" y="259" width="140" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="259" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="258" width="130" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="258" width="24" height="12" rx="6.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="960" y="251" width="158.8" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="1039.4" y="267.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Asked for, not used</text>
+<line x1="204" y1="292" x2="1160" y2="292" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="204" y="328" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 3</text>
+<rect x="284" y="319" width="110" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="319" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="318" width="20" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="318" width="100" height="12" rx="6.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="960" y="311" width="173.20000000000002" height="24" rx="12.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1046.6" y="327.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">Used, never mentioned</text>
+<line x1="204" y1="352" x2="1160" y2="352" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="204" y="388" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 4</text>
+<rect x="284" y="379" width="170" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="379" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="378" width="60" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="804" y="388" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">no data</text>
+<rect x="960" y="371" width="194.8" height="24" rx="12.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1057.4" y="387.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">Usage tracking to set up</text>
+<line x1="204" y1="412" x2="1160" y2="412" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="204" y="448" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 5</text>
+<rect x="284" y="439" width="140" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="439" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="804" y="448" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">no data</text>
+<rect x="960" y="431" width="144.4" height="24" rx="12.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1032.2" y="447.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">Launch to confirm</text>
+<line x1="204" y1="472" x2="1160" y2="472" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="204" y="508" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Feature 6</text>
+<rect x="284" y="499" width="110" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="504" y="499" width="70" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="498" width="80" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="498" width="70" height="12" rx="6.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="960" y="491" width="151.6" height="24" rx="12.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1035.8" y="507.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">Asked for and used</text>
+<line x1="204" y1="532" x2="1160" y2="532" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="40" y="626" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Each row links to its signals. A mention count and a usage metric stay in separate columns.</text>
+</svg>

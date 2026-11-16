@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+<rect x="0" y="0" width="1200" height="600" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">GEO: five pieces of work around one product</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="40" y="96" width="360" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="76" cy="136" r="18" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="76" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="106" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="600" text-anchor="start">Prototype</text>
+<text x="64" y="188" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">the same questions on several</text>
+<text x="64" y="208" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">AI engines, in parallel</text>
+<rect x="420" y="96" width="360" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="456" cy="136" r="18" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="456" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="486" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="600" text-anchor="start">Specs and mockups</text>
+<text x="444" y="188" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">setup wizard, dashboard,</text>
+<text x="444" y="208" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">display of natural answers</text>
+<rect x="800" y="96" width="360" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="836" cy="136" r="18" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="836" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="866" y="142" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="600" text-anchor="start">Measurement rules</text>
+<text x="824" y="188" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">678 answers collected, 313 labelled</text>
+<text x="824" y="208" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">by hand, about 30 written decisions</text>
+<rect x="230" y="272" width="360" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="266" cy="312" r="18" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="266" y="318" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="296" y="318" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="600" text-anchor="start">Market watch</text>
+<text x="254" y="364" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">55 capabilities, 10 vendors,</text>
+<text x="254" y="384" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">a weekly check of 48 pages</text>
+<rect x="610" y="272" width="360" height="150" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="646" cy="312" r="18" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="646" y="318" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="676" y="318" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="600" text-anchor="start">MCP server (alpha)</text>
+<text x="634" y="364" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">17 tools over the reports,</text>
+<text x="634" y="384" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">three eval layers</text>
+<rect x="40" y="460" width="1120" height="76" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="600" y="492" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#020617" font-weight="600" text-anchor="middle">Production app</text>
+<text x="600" y="516" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="middle">built by the engineering team from the epics. I own the product decisions, not the code.</text>
+<line x1="410" y1="422" x2="410" y2="460" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="410,460 403,450.2 417,450.2" fill="#cbd5e1"/>
+<line x1="790" y1="422" x2="790" y2="460" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="790,460 783,450.2 797,450.2" fill="#cbd5e1"/>
+<text x="40" y="586" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Vendors, brands and prices are left out on purpose.</text>
+</svg>

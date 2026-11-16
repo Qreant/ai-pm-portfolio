@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img">
+<rect x="0" y="0" width="1200" height="760" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Queue: one card at a time, a draft in my voice, my click to send</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="20" y="70" width="1160" height="650" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="20" y1="118" x2="1180" y2="118" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="236" y1="118" x2="236" y2="720" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="46" cy="94" r="6" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="66" cy="94" r="6" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="86" cy="94" r="6" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="256" y="82" width="58.0" height="24" rx="12.0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="285.0" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Board</text>
+<rect x="324.0" y="82" width="58.0" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Queue</text>
+<rect x="392.0" y="82" width="58.0" height="24" rx="12.0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">To-do</text>
+<rect x="460.0" y="82" width="72.4" height="24" rx="12.0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="496.2" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Reviews</text>
+<text x="36" y="146" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="start">SESSIONS</text>
+<rect x="32" y="160" width="192" height="46" rx="8" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="160" width="4" height="46" rx="0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="46" y="180" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Reply, ticket 1</text>
+<rect x="46" y="190" width="110" height="6" rx="3.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="183" r="5" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="218" width="192" height="46" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="218" width="4" height="46" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="46" y="238" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Release notes</text>
+<rect x="46" y="248" width="110" height="6" rx="3.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="241" r="5" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="276" width="192" height="46" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="276" width="4" height="46" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="46" y="296" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Pricing page</text>
+<rect x="46" y="306" width="110" height="6" rx="3.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="299" r="5" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="334" width="192" height="46" rx="8" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<rect x="32" y="334" width="4" height="46" rx="0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="46" y="354" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Review round 2</text>
+<rect x="46" y="364" width="110" height="6" rx="3.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<circle cx="210" cy="357" r="5" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="1160" y="154" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#64748b" font-weight="700" text-anchor="end">3 / 14</text>
+<rect x="260" y="166" width="900" height="30" rx="8" fill="#f8fafc" stroke="#020617" stroke-width="1.5"/>
+<rect x="260" y="166" width="520" height="30" rx="8" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="274" y="186" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Sending in 3 s. Esc cancels.</text>
+<rect x="350" y="212" width="720" height="450" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="350" y="212" width="6" height="450" rx="0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="374" y="240" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="start">SPACE A   TICKET   MENTION</text>
+<text x="374" y="268" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#020617" font-weight="700" text-anchor="start">Question from a developer on story 4</text>
+<rect x="374" y="290" width="640" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="374" y="308" width="600" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="374" y="326" width="380" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<text x="374" y="362" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Why here: you are mentioned and the status is Feedback required</text>
+<rect x="374" y="380" width="672" height="60" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="388" y="396" width="300" height="7" rx="3.5" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="412" width="420" height="7" rx="3.5" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="1032" y="402" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#e2e8f0" font-weight="400" text-anchor="end">session</text>
+<rect x="374" y="452" width="672" height="110" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1032" y="472" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="end">editable</text>
+<rect x="388" y="470" width="560" height="8" rx="4.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="490" width="600" height="8" rx="4.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="510" width="520" height="8" rx="4.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="530" width="300" height="8" rx="4.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="374" y="584" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Voice lint: score 0.4, no dash, no chat residue</text>
+<rect x="374" y="602" width="210" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="388" y="627" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Status: Action needed</text>
+<rect x="600" y="602" width="170" height="40" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="685" y="627" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">Send comment</text>
+<rect x="786" y="602" width="150" height="40" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="861" y="627" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="middle">Keep as to-do</text>
+<rect x="350" y="686" width="30" height="30" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="365" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">R</text>
+<text x="390" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Suggest reply</text>
+<rect x="514" y="686" width="30" height="30" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="529" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">T</text>
+<text x="554" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">To-do</text>
+<rect x="614" y="686" width="30" height="30" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="629" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">D</text>
+<text x="654" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Dismiss</text>
+<rect x="730" y="686" width="30" height="30" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="745" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">Z</text>
+<text x="770" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Undo</text>
+<text x="40" y="746" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">One key per action. Every send waits for my click.</text>
+</svg>

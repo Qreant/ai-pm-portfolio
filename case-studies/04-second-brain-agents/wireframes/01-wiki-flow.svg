@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img">
+<rect x="0" y="0" width="1200" height="560" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">The wiki: I choose the sources, the model keeps the pages</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<text x="40" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">SOURCES (never edited)</text>
+<text x="400" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">WIKI (kept by the model)</text>
+<text x="900" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">USE</text>
+<rect x="40" y="110" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="139.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Notes, threads, articles</text>
+<text x="170.0" y="158.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">one source at a time, discussed first</text>
+<rect x="40" y="206" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="235.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">6 help centres</text>
+<text x="170.0" y="254.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">about 1,060 articles, refreshed weekly</text>
+<rect x="40" y="302" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="331.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Sessions and sent replies</text>
+<text x="170.0" y="350.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">facts written after each one</text>
+<line x1="300" y1="142" x2="340" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="300" y1="238" x2="340" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="300" y1="334" x2="340" y2="334" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="340" y1="142" x2="340" y2="334" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="340" y1="238" x2="400" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="400,238 390.2,231 390.2,245" fill="#cbd5e1"/>
+<rect x="400" y="110" width="420" height="340" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="416" y="130" width="388" height="110" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="610.0" y="182.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Living pages: 42</text>
+<text x="610.0" y="201.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">projects, decisions, stakeholders, open questions</text>
+<line x1="610" y1="240" x2="610" y2="290" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="610,290 603,280.2 617,280.2" fill="#cbd5e1"/>
+<text x="626" y="270" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">links go one way only</text>
+<rect x="416" y="290" width="388" height="90" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="610.0" y="332.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Reference pages: 71</text>
+<text x="610.0" y="351.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e0f2fe" font-weight="400" text-anchor="middle">product knowledge, rebuilt from the help centres</text>
+<rect x="416" y="394" width="186" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="509.0" y="420.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Index</text>
+<rect x="618" y="394" width="186" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="711.0" y="420.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Log: 304 entries</text>
+<line x1="820" y1="238" x2="860" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="860" y1="142" x2="900" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="900,142 890.2,135 890.2,149" fill="#cbd5e1"/>
+<rect x="900" y="110" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1030.0" y="139.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Questions</text>
+<text x="1030.0" y="158.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">answer with a citation per claim</text>
+<rect x="900" y="206" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1030.0" y="235.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">6 product expert agents</text>
+<text x="1030.0" y="254.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">read the reference at query time</text>
+<rect x="900" y="302" width="260" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1030.0" y="331.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Epics, PRDs, answers to RFPs</text>
+<text x="1030.0" y="350.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">written from the pages</text>
+<line x1="860" y1="142" x2="860" y2="334" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="860" y1="238" x2="900" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="900,238 890.2,231 890.2,245" fill="#cbd5e1"/>
+<line x1="860" y1="334" x2="900" y2="334" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="900,334 890.2,327 890.2,341" fill="#cbd5e1"/>
+<text x="40" y="546" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">When a new fact contradicts a page, both claims stay, each with its source and date.</text>
+</svg>

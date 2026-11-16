@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img">
+<rect x="0" y="0" width="1200" height="580" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Cockpit: what runs alone, and what waits for my click</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<text x="40" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">SOURCES</text>
+<text x="330" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">READ AND SORT (no action possible)</text>
+<text x="700" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">MY DESK</text>
+<text x="980" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">WRITE</text>
+<rect x="40" y="110" width="220" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150.0" y="141.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Ticket tracker, 4 spaces</text>
+<line x1="260" y1="136" x2="295" y2="136" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="40" y="182" width="220" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150.0" y="213.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Mail</text>
+<line x1="260" y1="208" x2="295" y2="208" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="40" y="254" width="220" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="150.0" y="285.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Chat spaces</text>
+<line x1="260" y1="280" x2="295" y2="280" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="295" y1="136" x2="295" y2="280" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="295" y1="142" x2="330" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="330,142 320.2,135 320.2,149" fill="#cbd5e1"/>
+<rect x="330" y="110" width="300" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="139.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Night job in the cloud</text>
+<text x="480.0" y="158.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">reads the new items while I sleep</text>
+<line x1="480" y1="174" x2="480" y2="196" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="480,196 473,186.2 487,186.2" fill="#cbd5e1"/>
+<rect x="330" y="196" width="300" height="64" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="480.0" y="225.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Classifier</text>
+<text x="480.0" y="244.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e0f2fe" font-weight="400" text-anchor="middle">every tool disabled, text is data</text>
+<line x1="480" y1="260" x2="480" y2="282" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="480,282 473,272.2 487,272.2" fill="#cbd5e1"/>
+<rect x="330" y="282" width="300" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="305.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Rules for notification mail</text>
+<text x="480.0" y="324.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">archived, never parsed</text>
+<line x1="630" y1="228" x2="700" y2="228" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="700,228 690.2,221 690.2,235" fill="#cbd5e1"/>
+<rect x="700" y="110" width="220" height="318" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="810" y="136" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Local app</text>
+<rect x="716" y="152" width="188" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="810.0" y="182.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Queue</text>
+<rect x="716" y="218" width="188" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="810.0" y="248.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Board</text>
+<rect x="716" y="284" width="188" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="810.0" y="314.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">To-do</text>
+<rect x="716" y="350" width="188" height="50" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="810.0" y="380.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Claude Code sessions</text>
+<line x1="920" y1="177" x2="980" y2="177" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="980,177 970.2,170 970.2,184" fill="#cbd5e1"/>
+<rect x="980" y="110" width="180" height="134" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1070.0" y="174.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">My click</text>
+<text x="1070.0" y="193.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">then a 5 second</text>
+<text x="1070" y="210" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">cancel window</text>
+<line x1="1070" y1="244" x2="1070" y2="282" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="1070,282 1063,272.2 1077,272.2" fill="#cbd5e1"/>
+<rect x="980" y="282" width="180" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070.0" y="313.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Reply is sent</text>
+<line x1="1070" y1="334" x2="1070" y2="372" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="1070,372 1063,362.2 1077,362.2" fill="#cbd5e1"/>
+<rect x="980" y="372" width="180" height="56" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1070.0" y="397.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Wiki pass</text>
+<text x="1070.0" y="416.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">facts go to the second brain</text>
+<rect x="700" y="456" width="460" height="52" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="930.0" y="479.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">MCP server, 34 tools</text>
+<text x="930.0" y="498.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">each session gets its own token</text>
+<line x1="810" y1="428" x2="810" y2="456" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="40" y="566" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Only mail hygiene runs without a click. Fictional content.</text>
+</svg>

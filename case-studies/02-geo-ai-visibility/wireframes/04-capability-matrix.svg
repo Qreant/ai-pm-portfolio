@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img">
+<rect x="0" y="0" width="1200" height="620" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Capability matrix: the same 55 questions for every vendor</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="30" y="86" width="1140" height="484" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="288.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V1</text>
+<text x="364.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V2</text>
+<text x="440.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V3</text>
+<text x="516.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V4</text>
+<text x="592.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V5</text>
+<text x="668.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V6</text>
+<text x="744.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V7</text>
+<text x="820.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V8</text>
+<text x="896.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V9</text>
+<text x="972.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="700" text-anchor="middle">V10</text>
+<text x="1048.0" y="118" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">Us</text>
+<text x="50" y="154" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">A  Coverage</text>
+<rect x="254" y="134" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="330" y="134" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="134" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="134" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="134" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="634" y="134" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="134" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="134" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="134" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="938" y="134" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="134" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<text x="50" y="192" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">B  Setup</text>
+<rect x="254" y="172" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="172" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="172" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="172" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="172" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="634" y="172" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="172" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="172" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="172" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="172" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="1014" y="172" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<text x="50" y="230" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">C  Metrics</text>
+<rect x="254" y="210" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="210" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="210" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="210" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="210" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="634" y="210" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="710" y="210" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="786" y="210" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="210" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="210" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="210" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<text x="50" y="268" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">D  Sources</text>
+<rect x="254" y="248" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="248" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="248" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="248" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="558" y="248" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="248" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="248" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="248" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="862" y="248" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="248" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="248" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="50" y="306" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">E  Actions</text>
+<rect x="254" y="286" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="330" y="286" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="286" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="482" y="286" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="286" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="286" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="286" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="286" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="862" y="286" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="286" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="286" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="50" y="344" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">F  Reporting</text>
+<rect x="254" y="324" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="324" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="324" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="324" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="324" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="324" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="324" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="324" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="862" y="324" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="938" y="324" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="1014" y="324" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="50" y="382" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">G  Integrations</text>
+<rect x="254" y="362" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="362" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="362" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="482" y="362" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="362" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="362" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="362" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="786" y="362" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="362" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="362" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="362" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="50" y="420" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">H  Admin</text>
+<rect x="254" y="400" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="400" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="400" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="400" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="558" y="400" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="400" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="710" y="400" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="400" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="400" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="400" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="400" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="50" y="458" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">I  Packaging</text>
+<rect x="254" y="438" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="330" y="438" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="438" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="438" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="438" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="438" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="710" y="438" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="438" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="438" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="438" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="1014" y="438" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="50" y="496" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">J  Data model</text>
+<rect x="254" y="476" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="476" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="406" y="476" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="482" y="476" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="558" y="476" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="634" y="476" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="710" y="476" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="476" width="68" height="30" rx="4" fill="#7dd3fc" stroke="none" stroke-width="1.5"/>
+<rect x="862" y="476" width="68" height="30" rx="4" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<rect x="938" y="476" width="68" height="30" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="1014" y="476" width="68" height="30" rx="4" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<rect x="1010" y="128" width="76" height="384" rx="8" fill="none" stroke="#020617" stroke-width="2"/>
+<rect x="250" y="531" width="18" height="18" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="278" y="545" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">No evidence</text>
+<rect x="420" y="531" width="18" height="18" rx="4" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="448" y="545" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Partial</text>
+<rect x="590" y="531" width="18" height="18" rx="4" fill="#7dd3fc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="618" y="545" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Yes</text>
+<rect x="760" y="531" width="18" height="18" rx="4" fill="#0369a1" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="788" y="545" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">Leader</text>
+<text x="40" y="606" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Group names and scores are illustrative. Each real cell links to its evidence: a doc page, a changelog entry or a demo video.</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img">
+<rect x="0" y="0" width="1200" height="720" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Product dashboard: what the client reads</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="20" y="70" width="1160" height="610" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="20" y="70" width="160" height="610" rx="12" fill="#2d556e" stroke="#2d556e" stroke-width="1.5"/>
+<rect x="168" y="70" width="12" height="610" rx="0" fill="#2d556e" stroke="none" stroke-width="1.5"/>
+<line x1="180" y1="118" x2="1180" y2="118" stroke="#e2e8f0" stroke-width="1.5"/>
+<circle cx="52" cy="96" r="12" fill="#00ef61" stroke="none" stroke-width="1.5"/>
+<rect x="204" y="82" width="72.4" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="240.2" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">Brand A</text>
+<rect x="286.4" y="82" width="86.8" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="329.79999999999995" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Country X</text>
+<rect x="383.2" y="82" width="108.4" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="437.4" y="98.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="600" text-anchor="middle">Last 30 days</text>
+<rect x="20" y="136" width="4" height="32" rx="0" fill="#00ef61" stroke="none" stroke-width="1.5"/>
+<text x="46" y="156" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="start">Overview</text>
+<text x="46" y="196" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Visibility</text>
+<text x="46" y="236" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Competitors</text>
+<text x="46" y="276" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Sources</text>
+<text x="46" y="316" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Answers</text>
+<text x="46" y="356" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1" font-weight="500" text-anchor="start">Settings</text>
+<rect x="204" y="142" width="226" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="220" y="170" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Visibility</text>
+<text x="220" y="210" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#020617" font-weight="600" text-anchor="start">62%</text>
+<rect x="334" y="198" width="80" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="446" y="142" width="226" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="462" y="170" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Share of voice</text>
+<text x="462" y="210" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#020617" font-weight="600" text-anchor="start">24%</text>
+<rect x="576" y="198" width="80" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="688" y="142" width="226" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="704" y="170" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Average rank</text>
+<text x="704" y="210" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#020617" font-weight="600" text-anchor="start">2.3</text>
+<rect x="818" y="198" width="80" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="930" y="142" width="226" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="946" y="170" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Positive tone</text>
+<text x="946" y="210" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" fill="#020617" font-weight="600" text-anchor="start">71%</text>
+<rect x="1060" y="198" width="80" height="8" rx="4.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="204" y="254" width="470" height="300" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="220" y="284" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">Visibility by AI engine</text>
+<rect x="244" y="390.0" width="40" height="126.0" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="264" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E1</text>
+<rect x="312" y="417.0" width="40" height="99.0" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="332" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E2</text>
+<rect x="380" y="404.4" width="40" height="111.6" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="400" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E3</text>
+<rect x="448" y="444.0" width="40" height="72.0" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="468" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E4</text>
+<rect x="516" y="429.6" width="40" height="86.4" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="536" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E5</text>
+<rect x="584" y="397.2" width="40" height="118.8" rx="3" fill="#3b82f6" stroke="none" stroke-width="1.5"/>
+<text x="604" y="536" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">E6</text>
+<line x1="228" y1="516" x2="650" y2="516" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="690" y="254" width="470" height="300" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="706" y="284" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">You against competitors</text>
+<text x="706" y="314" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Brand</text>
+<text x="880" y="314" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Share of voice</text>
+<text x="1070" y="314" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Rank</text>
+<line x1="706" y1="324" x2="1144" y2="324" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="706" y="346" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="600" text-anchor="start">Brand A (you)</text>
+<rect x="880" y="336" width="110" height="12" rx="6.0" fill="#0ea5e9" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="346" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">2.3</text>
+<line x1="706" y1="364" x2="1144" y2="364" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="706" y="386" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="500" text-anchor="start">Brand B</text>
+<rect x="880" y="376" width="150" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="386" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">1.8</text>
+<line x1="706" y1="404" x2="1144" y2="404" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="706" y="426" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="500" text-anchor="start">Brand C</text>
+<rect x="880" y="416" width="80" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="426" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">3.1</text>
+<line x1="706" y1="444" x2="1144" y2="444" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="706" y="466" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="500" text-anchor="start">Brand D</text>
+<rect x="880" y="456" width="60" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="466" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">3.9</text>
+<line x1="706" y1="484" x2="1144" y2="484" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="706" y="506" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="500" text-anchor="start">Brand E</text>
+<rect x="880" y="496" width="36" height="12" rx="6.0" fill="#cbd5e1" stroke="none" stroke-width="1.5"/>
+<text x="1070" y="506" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="400" text-anchor="start">4.6</text>
+<rect x="204" y="570" width="956" height="92" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="220" y="600" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">Sources the engines cite most</text>
+<rect x="220" y="618" width="144.4" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="292.2" y="634.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">news-site.example</text>
+<rect x="374.4" y="618" width="158.8" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="453.79999999999995" y="634.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">review-site.example</text>
+<rect x="543.2" y="618" width="115.60000000000001" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="601.0" y="634.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">forum.example</text>
+<rect x="668.8000000000001" y="618" width="130.0" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="733.8000000000001" y="634.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">brand-a.example</text>
+<rect x="808.8000000000001" y="618" width="108.4" height="24" rx="12.0" fill="#f8fafc" stroke="none" stroke-width="1.5"/>
+<text x="863.0000000000001" y="634.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="middle">wiki.example</text>
+<text x="40" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Layout and numbers are illustrative. They are not the real product screens or real client data.</text>
+</svg>

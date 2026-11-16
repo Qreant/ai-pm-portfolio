@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img">
+<rect x="0" y="0" width="1200" height="600" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">Epic review: three sources, two reviewers, one report</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<text x="40" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">1. RESOLVE THE INPUTS</text>
+<text x="400" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">2. TWO READ-ONLY REVIEWERS</text>
+<text x="760" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">3. CROSS-CHECK</text>
+<text x="1000" y="94" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">4. REPORT</text>
+<rect x="40" y="110" width="280" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="180.0" y="139.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Live epic in the tracker</text>
+<text x="180.0" y="158.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">authority for the spec</text>
+<rect x="40" y="206" width="280" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="180.0" y="235.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Design frames</text>
+<text x="180.0" y="254.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">a proposal, not an authority</text>
+<rect x="40" y="302" width="280" height="64" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="180.0" y="331.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Production code</text>
+<text x="180.0" y="350.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">authority for behaviour</text>
+<rect x="40" y="410" width="280" height="56" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="180.0" y="435.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Finding zero</text>
+<text x="180.0" y="454.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">the local copy differs from the live epic</text>
+<rect x="400" y="126" width="280" height="96" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="540.0" y="171.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Design reviewer</text>
+<text x="540.0" y="190.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e0f2fe" font-weight="400" text-anchor="middle">epic against the frames, 11 gap codes</text>
+<rect x="400" y="270" width="280" height="96" rx="8" fill="#0369a1" stroke="#0369a1" stroke-width="1.5"/>
+<text x="540.0" y="315.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Production reviewer</text>
+<text x="540.0" y="334.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#e0f2fe" font-weight="400" text-anchor="middle">epic against the code, 12 gap codes</text>
+<line x1="320" y1="142" x2="400" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="400,142 390.2,135 390.2,149" fill="#cbd5e1"/>
+<line x1="320" y1="238" x2="360" y2="238" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="360" y1="238" x2="360" y2="190" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="360" y1="190" x2="400" y2="190" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="400,190 390.2,183 390.2,197" fill="#cbd5e1"/>
+<line x1="320" y1="142" x2="340" y2="142" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="340" y1="142" x2="340" y2="300" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="340" y1="300" x2="400" y2="300" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="400,300 390.2,293 390.2,307" fill="#cbd5e1"/>
+<line x1="320" y1="334" x2="400" y2="334" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="400,334 390.2,327 390.2,341" fill="#cbd5e1"/>
+<rect x="760" y="110" width="180" height="272" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="136" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">Five joins</text>
+<rect x="772" y="150" width="156" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="172" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">drawn, cannot be built</text>
+<rect x="772" y="194" width="156" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="216" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">label with no data</text>
+<rect x="772" y="238" width="156" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="260" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">convention reinvented</text>
+<rect x="772" y="282" width="156" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="304" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">already shipped</text>
+<rect x="772" y="326" width="156" height="34" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="850" y="348" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="middle">host shell not drawn</text>
+<line x1="680" y1="174" x2="760" y2="174" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="760,174 750.2,167 750.2,181" fill="#cbd5e1"/>
+<line x1="680" y1="318" x2="760" y2="318" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="760,318 750.2,311 750.2,325" fill="#cbd5e1"/>
+<line x1="940" y1="246" x2="1000" y2="246" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="1000,246 990.2,239 990.2,253" fill="#cbd5e1"/>
+<rect x="1000" y="110" width="160" height="272" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="1012" y="122" width="136" height="42" rx="8" fill="#0369a1" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1080" y="148" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">Severity 1</text>
+<rect x="1012" y="173" width="136" height="42" rx="8" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1080" y="199" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">Severity 2</text>
+<rect x="1012" y="224" width="136" height="42" rx="8" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1080" y="250" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">Severity 3</text>
+<rect x="1012" y="275" width="136" height="42" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1080" y="301" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">Severity 4</text>
+<rect x="1012" y="326" width="136" height="42" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1080" y="352" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#020617" font-weight="700" text-anchor="middle">No action</text>
+<rect x="1000" y="410" width="160" height="56" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1080.0" y="435.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="middle">I decide</text>
+<text x="1080.0" y="454.0" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="middle">the skill stops here</text>
+<line x1="1080" y1="382" x2="1080" y2="410" stroke="#cbd5e1" stroke-width="1.5"/>
+<polygon points="1080,410 1073,400.2 1087,400.2" fill="#cbd5e1"/>
+<text x="40" y="586" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">Each finding cites both sides and is marked confirmed or unverified. The reviewers never edit anything.</text>
+</svg>

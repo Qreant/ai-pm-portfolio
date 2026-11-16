@@ -1,0 +1,10 @@
+tools/denylist.local.txt
+sources.local.md
+__pycache__/
+.DS_Store
+*.png
+preview.local.html
+# drawing helper and build scripts stay local (they hold design system values)
+tools/wf.py
+tools/build_*.py
+tools/shots.sh

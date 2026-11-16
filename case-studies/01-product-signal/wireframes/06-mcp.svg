@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img">
+<rect x="0" y="0" width="1200" height="720" rx="0" fill="#f1f5f9" stroke="none" stroke-width="1.5"/>
+<text x="40" y="46" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">MCP server: a PM asks from their own Claude</text>
+<rect x="1010" y="26" width="150" height="26" rx="13" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="1085" y="44" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="700" text-anchor="middle">MOCKUP ONLY</text>
+<rect x="20" y="70" width="1160" height="610" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<line x1="320" y1="70" x2="320" y2="680" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="108" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">Connectors</text>
+<rect x="40" y="122" width="260" height="56" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="64" cy="150" r="6" fill="#10b981" stroke="none" stroke-width="1.5"/>
+<text x="80" y="146" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="600" text-anchor="start">Product Signal</text>
+<text x="80" y="164" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">signed in with the company account</text>
+<text x="44" y="214" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">32 tools</text>
+<rect x="40" y="228" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="247" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="500" text-anchor="start">list_products</text>
+<rect x="40" y="264" width="260" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="54" y="283" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#0369a1" font-weight="600" text-anchor="start">search_signals</text>
+<rect x="40" y="300" width="260" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="54" y="319" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#0369a1" font-weight="600" text-anchor="start">count_signals</text>
+<rect x="40" y="336" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="355" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="500" text-anchor="start">list_themes</text>
+<rect x="40" y="372" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="391" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="500" text-anchor="start">get_theme</text>
+<rect x="40" y="408" width="260" height="28" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="54" y="427" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#0369a1" font-weight="600" text-anchor="start">get_health</text>
+<rect x="40" y="444" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="463" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="500" text-anchor="start">support_pulse</text>
+<rect x="40" y="480" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="499" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="500" text-anchor="start">feature_report</text>
+<text x="44" y="540" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">+ 24 more</text>
+<text x="44" y="584" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">6 expert prompts</text>
+<rect x="40" y="598" width="260" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="54" y="617" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="400" text-anchor="start">ask_product_a, ask_product_b ...</text>
+<rect x="700" y="96" width="450" height="44" rx="14" fill="#e0f2fe" stroke="none" stroke-width="1.5"/>
+<text x="720" y="123" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#020617" font-weight="400" text-anchor="start">Is the export limit a real barrier on Product A?</text>
+<rect x="350" y="166" width="560" height="38" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="364" y="190" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#0369a1" font-weight="600" text-anchor="start">search_signals</text>
+<text x="500" y="190" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">product A, last 30 days</text>
+<text x="896" y="190" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="end">12 signals</text>
+<rect x="350" y="216" width="560" height="38" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="364" y="240" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#0369a1" font-weight="600" text-anchor="start">count_signals</text>
+<text x="500" y="240" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">product A, query: export limit</text>
+<text x="896" y="240" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="end">8 calls, 4 tickets</text>
+<rect x="350" y="266" width="560" height="38" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="364" y="290" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#0369a1" font-weight="600" text-anchor="start">get_health</text>
+<text x="500" y="290" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">product A</text>
+<text x="896" y="290" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#020617" font-weight="600" text-anchor="end">adoption of export: 6%</text>
+<rect x="350" y="330" width="800" height="250" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="370" y="364" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#020617" font-weight="600" text-anchor="start">A small group of accounts raised it, and few accounts use the export.</text>
+<rect x="370" y="388" width="700" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="1080" y="380" width="26" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="1093.0" y="396.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">1</text>
+<rect x="370" y="412" width="620" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="436" width="540" height="10" rx="5.0" fill="#e2e8f0" stroke="none" stroke-width="1.5"/>
+<rect x="920" y="428" width="26" height="24" rx="12.0" fill="#0369a1" stroke="none" stroke-width="1.5"/>
+<text x="933.0" y="444.5" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" font-weight="600" text-anchor="middle">2</text>
+<rect x="370" y="470" width="370" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="386" y="496" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">What customers say</text>
+<text x="386" y="534" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">8 calls raised it</text>
+<rect x="760" y="470" width="370" height="86" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="776" y="496" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="700" text-anchor="start">What they do</text>
+<text x="776" y="534" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#020617" font-weight="600" text-anchor="start">6% adoption</text>
+<rect x="350" y="610" width="800" height="44" rx="22" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="374" y="637" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#64748b" font-weight="400" text-anchor="start">Ask a follow-up...</text>
+<text x="40" y="706" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b" font-weight="400" text-anchor="start">The server tells the agent to name the product first, to cite every claim, and never to present a mention count as a usage metric.</text>
+</svg>
