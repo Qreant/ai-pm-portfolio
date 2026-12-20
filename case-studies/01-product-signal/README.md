@@ -24,7 +24,7 @@ The team reads the result in three places:
 
 - A dashboard, with a weekly Pulse per product, a Features view and a chat.
 - An email digest per product every Monday, where each theme links back to the exact run.
-- An MCP server (32 tools and 6 product expert prompts), so each PM can ask from their own Claude. Access is by invitation, with the company Google sign-in.
+- An MCP server (nearly 40 tools and 6 product expert prompts), so each PM can ask from their own Claude. Access is by invitation, with the company Google sign-in.
 
 ![Pulse](wireframes/02-pulse.svg)
 

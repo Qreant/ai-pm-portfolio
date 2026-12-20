@@ -14,6 +14,10 @@ For a PM the hard part is that nothing is stable: the engines change, the answer
 
 I own the product decisions: what we measure and how, the setup flow, the screens, the epics. The engineering team builds the production app. Around it I built my own tools with Claude Code, to decide with evidence and not with opinions.
 
+## Result
+
+GEO started with my own prototype. We took it to market in 4 months, and within 6 months of launch more than 30 of the world's biggest brands had bought it.
+
 ![Overview](wireframes/01-overview.svg)
 
 ## What I built
